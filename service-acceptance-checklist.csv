@@ -1,0 +1,10 @@
+check_id,area,check_description,pass_condition,owner,reviewer,evidence_url,status,review_date,exception,next_action,due_date
+SA-01,Service ownership,Confirm the service operating owner and responsibility boundary,Primary and backup owners acknowledge the documented service scope,,,,Not assessed,,,,
+SA-02,Dependency ownership,Confirm ownership for critical dependencies,Each critical dependency has an identified owner and a reviewed support route,,,,Not assessed,,,,
+SA-03,Alert routing,Exercise an agreed representative alert,Test event reaches the intended queue and the receiving team demonstrates the agreed response,,,,Not assessed,,,,
+SA-04,Incident coordination,Walk through triage and escalation,Named roles demonstrate the agreed triage escalation and stakeholder communication sequence,,,,Not assessed,,,,
+SA-05,Support access,Validate approved operating access,Receiving operators demonstrate required access using the approved access controls,,,,Not assessed,,,,
+SA-06,Recovery readiness,Review and rehearse the recovery procedure,Appropriate rehearsal evidence is reviewed against service-specific recovery requirements,,,,Not assessed,,,,
+SA-07,Runbook usability,Have an operator follow a selected runbook,Operator completes the approved procedure and any missing or incorrect steps are resolved or formally recorded,,,,Not assessed,,,,
+SA-08,Supplier handoff,Confirm cross-supplier ownership and escalation,Internal and supplier owners acknowledge the responsibility boundary and escalation route,,,,Not assessed,,,,
+SA-09,Stabilization exit,Review closure criteria and open exceptions,Decision owner reviews the agreed observation period acceptance evidence and disposition of remaining work,,,,Not assessed,,,,
