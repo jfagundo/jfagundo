@@ -20,6 +20,10 @@ My [data center migration decision brief](https://joaquinfagundo.org/2026/11/25/
 
 ## Articles and working resources
 
+- [What evidence should a change board see before cutover?](change-readiness-evidence.md)
+- [Who owns the next move in a supplier escalation?](supplier-escalation-ownership.md)
+- [What to do with cloud spend you cannot allocate yet](cloud-cost-allocation-exceptions.md)
+
 - **[After the Cutover: Prove That Operations Can Run the Service](service-acceptance-after-migration.md)** — a practical guide to evidence, ownership, rehearsals and service acceptance after a migration.
 - **[Download the service acceptance checklist](service-acceptance-checklist.csv)** — nine starting checks with fields for owners, pass conditions, evidence and open actions. Download a copy and adapt it to your service.
 
